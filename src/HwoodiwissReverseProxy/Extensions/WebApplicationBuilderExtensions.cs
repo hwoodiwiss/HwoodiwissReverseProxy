@@ -1,6 +1,7 @@
 ﻿using System.IO.Compression;
 using System.Reflection;
 using Hwoodiwiss.Extensions.Hosting;
+using HwoodiwissReverseProxy.Features.BotDefence;
 using HwoodiwissReverseProxy.Infrastructure;
 using Microsoft.AspNetCore.StaticFiles;
 using Yarp.ReverseProxy.Configuration;
@@ -40,7 +41,7 @@ public static class WebApplicationBuilderExtensions
     {
         builder.WithName(ProxyComponentName);
         builder.Services.AddSingleton(proxyConfigProvider);
-        builder.Services.AddReverseProxy();
+        builder.Services.AddReverseProxy().AddBotDefence();
 
         return builder;
     }
