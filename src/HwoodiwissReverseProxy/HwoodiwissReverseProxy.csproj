@@ -11,6 +11,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="HwoodiwissReverseProxy.Tests.Unit" />
+    <InternalsVisibleTo Include="HwoodiwissReverseProxy.Tests.Integration" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\..\src\HwoodiwissReverseProxy.UI\HwoodiwissReverseProxy.UI.csproj" />
   </ItemGroup>
 
